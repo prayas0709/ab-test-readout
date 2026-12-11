@@ -1,0 +1,705 @@
+[
+ {
+  "id": "checkout-copy",
+  "name": "Checkout button copy",
+  "hypothesis": "Saying 'Start free trial' instead of 'Sign up' increases checkout completion.",
+  "primary": "Checkout completion rate",
+  "started": "2026-11-04",
+  "days": 30,
+  "control": {
+   "users": 101926,
+   "conversions": 4204
+  },
+  "treatment": {
+   "users": 101488,
+   "conversions": 4510
+  },
+  "control_rate": 0.04124560955987677,
+  "treatment_rate": 0.04443875137947344,
+  "p": 0.000376,
+  "z": 3.556,
+  "lift": 0.0774177386070908,
+  "lift_low": 0.03630828174167873,
+  "lift_high": 0.11852719547250286,
+  "diff_low": 0.0014331146220071796,
+  "diff_high": 0.00495316901718615,
+  "decision": "ship",
+  "rationale": [
+   "The lift is real: +7.7% with a 95% interval of +3.6% to +11.9%, and every guardrail held.",
+   "A daily peek would have called it on day 21; that is why the rule is fixed-horizon, not look-until-significant."
+  ],
+  "guardrails": [
+   {
+    "name": "Revenue per visitor",
+    "control": 812.4,
+    "treatment": 806.1,
+    "higher_is_worse": false,
+    "tolerance": 0.01,
+    "note": "INR, 30-day window",
+    "change": -0.007754800590841894,
+    "breached": false
+   },
+   {
+    "name": "Support contacts per 1k users",
+    "control": 4.1,
+    "treatment": 4.14,
+    "higher_is_worse": true,
+    "tolerance": 0.02,
+    "note": "tickets raised after signup",
+    "change": 0.009756097560975618,
+    "breached": false
+   },
+   {
+    "name": "p95 page load (ms)",
+    "control": 640,
+    "treatment": 645,
+    "higher_is_worse": true,
+    "tolerance": 0.05,
+    "note": "no front-end change shipped",
+    "change": 0.0078125,
+    "breached": false
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mobile",
+    "control_rate": 0.03937908496732026,
+    "treatment_rate": 0.044844517184942714,
+    "lift": 0.13879022892883577,
+    "p": 2e-06,
+    "significant": true
+   },
+   {
+    "name": "Desktop",
+    "control_rate": 0.04387254901960784,
+    "treatment_rate": 0.04743276283618582,
+    "lift": 0.08114900766278298,
+    "p": 0.014786,
+    "significant": true
+   },
+   {
+    "name": "New visitors",
+    "control_rate": 0.04197183098591549,
+    "treatment_rate": 0.049297752808988765,
+    "lift": 0.1745437749792626,
+    "p": 0.0,
+    "significant": true
+   },
+   {
+    "name": "Returning",
+    "control_rate": 0.03935483870967742,
+    "treatment_rate": 0.037987012987012986,
+    "lift": -0.034756227379178176,
+    "p": 0.377904,
+    "significant": false
+   }
+  ],
+  "peeking": {
+   "days": [
+    {
+     "day": 1,
+     "p": 0.625608,
+     "lift": 0.05845952146837097
+    },
+    {
+     "day": 2,
+     "p": 0.708849,
+     "lift": 0.030885991625428266
+    },
+    {
+     "day": 3,
+     "p": 0.765393,
+     "lift": 0.01958298027907235
+    },
+    {
+     "day": 4,
+     "p": 0.613987,
+     "lift": 0.029164363332895515
+    },
+    {
+     "day": 5,
+     "p": 0.300364,
+     "lift": 0.05330956543054577
+    },
+    {
+     "day": 6,
+     "p": 0.308344,
+     "lift": 0.04759507865210999
+    },
+    {
+     "day": 7,
+     "p": 0.239369,
+     "lift": 0.051066981903899133
+    },
+    {
+     "day": 8,
+     "p": 0.395107,
+     "lift": 0.03421163617375944
+    },
+    {
+     "day": 9,
+     "p": 0.314072,
+     "lift": 0.038201531769452624
+    },
+    {
+     "day": 10,
+     "p": 0.232335,
+     "lift": 0.04284950919707198
+    },
+    {
+     "day": 11,
+     "p": 0.052497,
+     "lift": 0.0676954485399146
+    },
+    {
+     "day": 12,
+     "p": 0.053069,
+     "lift": 0.06442747295858142
+    },
+    {
+     "day": 13,
+     "p": 0.062796,
+     "lift": 0.059513446396511904
+    },
+    {
+     "day": 14,
+     "p": 0.159625,
+     "lift": 0.043130708037288024
+    },
+    {
+     "day": 15,
+     "p": 0.191564,
+     "lift": 0.03876674819721693
+    },
+    {
+     "day": 16,
+     "p": 0.20896,
+     "lift": 0.03608609459121026
+    },
+    {
+     "day": 17,
+     "p": 0.34088,
+     "lift": 0.026564579085923024
+    },
+    {
+     "day": 18,
+     "p": 0.391638,
+     "lift": 0.023202279418850225
+    },
+    {
+     "day": 19,
+     "p": 0.165424,
+     "lift": 0.03704027713333646
+    },
+    {
+     "day": 20,
+     "p": 0.085305,
+     "lift": 0.044978125934032276
+    },
+    {
+     "day": 21,
+     "p": 0.04097,
+     "lift": 0.052311038265002274
+    },
+    {
+     "day": 22,
+     "p": 0.016711,
+     "lift": 0.06017932190153541
+    },
+    {
+     "day": 23,
+     "p": 0.016092,
+     "lift": 0.05906519605763738
+    },
+    {
+     "day": 24,
+     "p": 0.002131,
+     "lift": 0.07428470341181681
+    },
+    {
+     "day": 25,
+     "p": 0.000264,
+     "lift": 0.0869982259959945
+    },
+    {
+     "day": 26,
+     "p": 7.7e-05,
+     "lift": 0.09286100799322661
+    },
+    {
+     "day": 27,
+     "p": 9.5e-05,
+     "lift": 0.08993411379442628
+    },
+    {
+     "day": 28,
+     "p": 0.000133,
+     "lift": 0.08624386310722065
+    },
+    {
+     "day": 29,
+     "p": 0.000258,
+     "lift": 0.08104494406242368
+    },
+    {
+     "day": 30,
+     "p": 0.000376,
+     "lift": 0.07741773860709089
+    }
+   ],
+   "first_crossing": 21
+  },
+  "required_per_arm": 149445
+ },
+ {
+  "id": "onboarding-tour",
+  "name": "Onboarding tour v2",
+  "hypothesis": "A shorter three-step tour increases week-1 activation.",
+  "primary": "Week-1 activation rate",
+  "started": "2026-11-22",
+  "days": 30,
+  "control": {
+   "users": 62763,
+   "conversions": 11507
+  },
+  "treatment": {
+   "users": 62322,
+   "conversions": 11800
+  },
+  "control_rate": 0.1833405031626914,
+  "treatment_rate": 0.18933923815025192,
+  "p": 0.006443,
+  "z": 2.7244,
+  "lift": 0.03271909307588949,
+  "lift_low": 0.009555773488023896,
+  "lift_high": 0.05588241266375508,
+  "diff_low": 0.0016830553535227,
+  "diff_high": 0.010314414621598322,
+  "decision": "hold",
+  "rationale": [
+   "The primary metric moved well (+3.3%), but support contacts per 1k users moved +11.0% against a 2% tolerance. Hold the rollout until that is explained, not ignored.",
+   "A daily peek would have called it on day 4; that is why the rule is fixed-horizon, not look-until-significant."
+  ],
+  "guardrails": [
+   {
+    "name": "Support contacts per 1k users",
+    "control": 6.2,
+    "treatment": 6.88,
+    "higher_is_worse": true,
+    "tolerance": 0.02,
+    "note": "tickets raised in week 1",
+    "change": 0.10967741935483866,
+    "breached": true
+   },
+   {
+    "name": "Revenue per visitor",
+    "control": 740.0,
+    "treatment": 742.5,
+    "higher_is_worse": false,
+    "tolerance": 0.01,
+    "note": "INR, 30-day window",
+    "change": 0.0033783783783783786,
+    "breached": false
+   }
+  ],
+  "segments": [
+   {
+    "name": "Self-serve",
+    "control_rate": 0.1830952380952381,
+    "treatment_rate": 0.18847980997624703,
+    "lift": 0.029408585045822545,
+    "p": 0.044705,
+    "significant": true
+   },
+   {
+    "name": "Sales-led",
+    "control_rate": 0.1830952380952381,
+    "treatment_rate": 0.188755980861244,
+    "lift": 0.030916930581566804,
+    "p": 0.136434,
+    "significant": false
+   }
+  ],
+  "peeking": {
+   "days": [
+    {
+     "day": 1,
+     "p": 0.540293,
+     "lift": 0.03718746421345953
+    },
+    {
+     "day": 2,
+     "p": 0.083843,
+     "lift": 0.07793898078660955
+    },
+    {
+     "day": 3,
+     "p": 0.176862,
+     "lift": 0.050024515836330385
+    },
+    {
+     "day": 4,
+     "p": 0.034073,
+     "lift": 0.06966226737191383
+    },
+    {
+     "day": 5,
+     "p": 0.031438,
+     "lift": 0.0634159510814023
+    },
+    {
+     "day": 6,
+     "p": 0.019648,
+     "lift": 0.06306893683041093
+    },
+    {
+     "day": 7,
+     "p": 0.001187,
+     "lift": 0.08201476680910225
+    },
+    {
+     "day": 8,
+     "p": 0.000559,
+     "lift": 0.08206318618726938
+    },
+    {
+     "day": 9,
+     "p": 0.000237,
+     "lift": 0.08252620935554256
+    },
+    {
+     "day": 10,
+     "p": 0.000118,
+     "lift": 0.08200892164588125
+    },
+    {
+     "day": 11,
+     "p": 0.000777,
+     "lift": 0.06763013495198011
+    },
+    {
+     "day": 12,
+     "p": 0.003331,
+     "lift": 0.05594479456911228
+    },
+    {
+     "day": 13,
+     "p": 0.004511,
+     "lift": 0.051882685591258415
+    },
+    {
+     "day": 14,
+     "p": 0.006198,
+     "lift": 0.04809824667574869
+    },
+    {
+     "day": 15,
+     "p": 0.007083,
+     "lift": 0.04556087011410881
+    },
+    {
+     "day": 16,
+     "p": 0.003907,
+     "lift": 0.047241443194189214
+    },
+    {
+     "day": 17,
+     "p": 0.017232,
+     "lift": 0.03775044862606425
+    },
+    {
+     "day": 18,
+     "p": 0.004137,
+     "lift": 0.04442999755829047
+    },
+    {
+     "day": 19,
+     "p": 0.002764,
+     "lift": 0.045239543856594455
+    },
+    {
+     "day": 20,
+     "p": 0.011521,
+     "lift": 0.03707236721410223
+    },
+    {
+     "day": 21,
+     "p": 0.028513,
+     "lift": 0.03130736321763239
+    },
+    {
+     "day": 22,
+     "p": 0.02153,
+     "lift": 0.032116786582397694
+    },
+    {
+     "day": 23,
+     "p": 0.027431,
+     "lift": 0.03014415076717536
+    },
+    {
+     "day": 24,
+     "p": 0.013115,
+     "lift": 0.03330246145375604
+    },
+    {
+     "day": 25,
+     "p": 0.015486,
+     "lift": 0.031794202127842786
+    },
+    {
+     "day": 26,
+     "p": 0.008777,
+     "lift": 0.033814899644070584
+    },
+    {
+     "day": 27,
+     "p": 0.005968,
+     "lift": 0.03486371045336667
+    },
+    {
+     "day": 28,
+     "p": 0.006532,
+     "lift": 0.0338363712687304
+    },
+    {
+     "day": 29,
+     "p": 0.003535,
+     "lift": 0.03565958922131829
+    },
+    {
+     "day": 30,
+     "p": 0.006443,
+     "lift": 0.03271909307588938
+    }
+   ],
+   "first_crossing": 4
+  },
+  "required_per_arm": 28507
+ },
+ {
+  "id": "pricing-banner",
+  "name": "Pricing page banner",
+  "hypothesis": "A discount banner on the pricing page increases plan upgrades.",
+  "primary": "Plan upgrade rate",
+  "started": "2026-11-18",
+  "days": 30,
+  "control": {
+   "users": 47787,
+   "conversions": 2386
+  },
+  "treatment": {
+   "users": 49082,
+   "conversions": 2418
+  },
+  "control_rate": 0.04992989725239082,
+  "treatment_rate": 0.04926449614930117,
+  "p": 0.633421,
+  "z": -0.4769,
+  "lift": -0.013326706837110288,
+  "lift_low": -0.0684632546085151,
+  "lift_high": 0.04180984093429452,
+  "diff_low": -0.0034001965986545013,
+  "diff_high": 0.0020693943924751995,
+  "decision": "keep running",
+  "rationale": [
+   "Not enough evidence: p = 0.63, and the interval on the lift (-6.8% to +4.2%) still contains zero. At this base rate the test needs about 122,305 users per arm to detect a 5% relative change."
+  ],
+  "guardrails": [
+   {
+    "name": "Revenue per visitor",
+    "control": 1180.0,
+    "treatment": 1176.0,
+    "higher_is_worse": false,
+    "tolerance": 0.01,
+    "note": "INR, 30-day window",
+    "change": -0.003389830508474576,
+    "breached": false
+   },
+   {
+    "name": "Discount take-up",
+    "control": 0.0,
+    "treatment": 0.31,
+    "higher_is_worse": true,
+    "tolerance": 0.5,
+    "note": "share of upgrades using a code",
+    "change": 0.0,
+    "breached": false
+   }
+  ],
+  "segments": [
+   {
+    "name": "Starter plan",
+    "control_rate": 0.046538461538461535,
+    "treatment_rate": 0.047876447876447875,
+    "lift": 0.028750119659210607,
+    "p": 0.472369,
+    "significant": false
+   },
+   {
+    "name": "Growth plan",
+    "control_rate": 0.056363636363636366,
+    "treatment_rate": 0.05678733031674208,
+    "lift": 0.00751715078090785,
+    "p": 0.847302,
+    "significant": false
+   }
+  ],
+  "peeking": {
+   "days": [
+    {
+     "day": 1,
+     "p": 0.921479,
+     "lift": -0.016165788349238097
+    },
+    {
+     "day": 2,
+     "p": 0.771239,
+     "lift": 0.03303359096313918
+    },
+    {
+     "day": 3,
+     "p": 0.663623,
+     "lift": 0.040083451907635625
+    },
+    {
+     "day": 4,
+     "p": 0.751042,
+     "lift": -0.02434296172141126
+    },
+    {
+     "day": 5,
+     "p": 0.64229,
+     "lift": -0.03151710762356319
+    },
+    {
+     "day": 6,
+     "p": 0.334317,
+     "lift": -0.05924429189622482
+    },
+    {
+     "day": 7,
+     "p": 0.441808,
+     "lift": -0.044245418181438456
+    },
+    {
+     "day": 8,
+     "p": 0.170105,
+     "lift": -0.07356622527911261
+    },
+    {
+     "day": 9,
+     "p": 0.400409,
+     "lift": -0.04327533091209357
+    },
+    {
+     "day": 10,
+     "p": 0.432659,
+     "lift": -0.03845534007717555
+    },
+    {
+     "day": 11,
+     "p": 0.310504,
+     "lift": -0.046609645931437904
+    },
+    {
+     "day": 12,
+     "p": 0.232009,
+     "lift": -0.052178310858743915
+    },
+    {
+     "day": 13,
+     "p": 0.272683,
+     "lift": -0.046314561401100796
+    },
+    {
+     "day": 14,
+     "p": 0.258097,
+     "lift": -0.046027397130698255
+    },
+    {
+     "day": 15,
+     "p": 0.34202,
+     "lift": -0.03747551711733099
+    },
+    {
+     "day": 16,
+     "p": 0.155558,
+     "lift": -0.053761898312352896
+    },
+    {
+     "day": 17,
+     "p": 0.14367,
+     "lift": -0.053692988885473136
+    },
+    {
+     "day": 18,
+     "p": 0.101073,
+     "lift": -0.05814764251640625
+    },
+    {
+     "day": 19,
+     "p": 0.193285,
+     "lift": -0.045196896401379694
+    },
+    {
+     "day": 20,
+     "p": 0.179014,
+     "lift": -0.04520259479014066
+    },
+    {
+     "day": 21,
+     "p": 0.14442,
+     "lift": -0.04781104739659647
+    },
+    {
+     "day": 22,
+     "p": 0.213428,
+     "lift": -0.04002040117222083
+    },
+    {
+     "day": 23,
+     "p": 0.248894,
+     "lift": -0.03636932290221895
+    },
+    {
+     "day": 24,
+     "p": 0.394136,
+     "lift": -0.026351669600138905
+    },
+    {
+     "day": 25,
+     "p": 0.57916,
+     "lift": -0.016925186892062016
+    },
+    {
+     "day": 26,
+     "p": 0.580113,
+     "lift": -0.016571766993180193
+    },
+    {
+     "day": 27,
+     "p": 0.818997,
+     "lift": -0.0067454875131854886
+    },
+    {
+     "day": 28,
+     "p": 0.787788,
+     "lift": -0.007794876333209633
+    },
+    {
+     "day": 29,
+     "p": 0.579578,
+     "lift": -0.015701583842987032
+    },
+    {
+     "day": 30,
+     "p": 0.633421,
+     "lift": -0.013326706837110236
+    }
+   ],
+   "first_crossing": null
+  },
+  "required_per_arm": 122305
+ }
+]

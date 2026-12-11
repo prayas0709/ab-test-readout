@@ -1,0 +1,920 @@
+[
+ {
+  "id": "checkout-copy",
+  "name": "Checkout button copy",
+  "hypothesis": "Saying 'Start free trial' instead of 'Sign up' increases checkout completion.",
+  "metric": "checkout_completion",
+  "primary": "Checkout completion rate",
+  "started": "2026-11-04",
+  "days": 30,
+  "control_daily": [
+   {
+    "users": 3273,
+    "conversions": 135
+   },
+   {
+    "users": 3666,
+    "conversions": 161
+   },
+   {
+    "users": 3486,
+    "conversions": 152
+   },
+   {
+    "users": 3582,
+    "conversions": 139
+   },
+   {
+    "users": 3695,
+    "conversions": 165
+   },
+   {
+    "users": 3709,
+    "conversions": 153
+   },
+   {
+    "users": 3358,
+    "conversions": 147
+   },
+   {
+    "users": 3320,
+    "conversions": 160
+   },
+   {
+    "users": 3313,
+    "conversions": 143
+   },
+   {
+    "users": 3702,
+    "conversions": 169
+   },
+   {
+    "users": 2957,
+    "conversions": 103
+   },
+   {
+    "users": 3631,
+    "conversions": 164
+   },
+   {
+    "users": 3173,
+    "conversions": 137
+   },
+   {
+    "users": 2953,
+    "conversions": 144
+   },
+   {
+    "users": 2900,
+    "conversions": 131
+   },
+   {
+    "users": 3539,
+    "conversions": 157
+   },
+   {
+    "users": 3044,
+    "conversions": 117
+   },
+   {
+    "users": 3549,
+    "conversions": 155
+   },
+   {
+    "users": 2960,
+    "conversions": 95
+   },
+   {
+    "users": 3785,
+    "conversions": 144
+   },
+   {
+    "users": 3377,
+    "conversions": 137
+   },
+   {
+    "users": 3690,
+    "conversions": 132
+   },
+   {
+    "users": 3588,
+    "conversions": 151
+   },
+   {
+    "users": 3848,
+    "conversions": 132
+   },
+   {
+    "users": 3834,
+    "conversions": 132
+   },
+   {
+    "users": 3315,
+    "conversions": 111
+   },
+   {
+    "users": 3168,
+    "conversions": 127
+   },
+   {
+    "users": 3334,
+    "conversions": 146
+   },
+   {
+    "users": 2830,
+    "conversions": 121
+   },
+   {
+    "users": 3347,
+    "conversions": 144
+   }
+  ],
+  "treatment_daily": [
+   {
+    "users": 3390,
+    "conversions": 148
+   },
+   {
+    "users": 3000,
+    "conversions": 133
+   },
+   {
+    "users": 4063,
+    "conversions": 177
+   },
+   {
+    "users": 3273,
+    "conversions": 134
+   },
+   {
+    "users": 3460,
+    "conversions": 177
+   },
+   {
+    "users": 3862,
+    "conversions": 163
+   },
+   {
+    "users": 3212,
+    "conversions": 151
+   },
+   {
+    "users": 3348,
+    "conversions": 149
+   },
+   {
+    "users": 3710,
+    "conversions": 171
+   },
+   {
+    "users": 3448,
+    "conversions": 171
+   },
+   {
+    "users": 3029,
+    "conversions": 151
+   },
+   {
+    "users": 3298,
+    "conversions": 154
+   },
+   {
+    "users": 3580,
+    "conversions": 155
+   },
+   {
+    "users": 3336,
+    "conversions": 136
+   },
+   {
+    "users": 3099,
+    "conversions": 136
+   },
+   {
+    "users": 3101,
+    "conversions": 137
+   },
+   {
+    "users": 3750,
+    "conversions": 129
+   },
+   {
+    "users": 3138,
+    "conversions": 132
+   },
+   {
+    "users": 2961,
+    "conversions": 135
+   },
+   {
+    "users": 3151,
+    "conversions": 144
+   },
+   {
+    "users": 3217,
+    "conversions": 158
+   },
+   {
+    "users": 3093,
+    "conversions": 137
+   },
+   {
+    "users": 3757,
+    "conversions": 164
+   },
+   {
+    "users": 3320,
+    "conversions": 168
+   },
+   {
+    "users": 3195,
+    "conversions": 158
+   },
+   {
+    "users": 3553,
+    "conversions": 153
+   },
+   {
+    "users": 3660,
+    "conversions": 150
+   },
+   {
+    "users": 3722,
+    "conversions": 162
+   },
+   {
+    "users": 3313,
+    "conversions": 132
+   },
+   {
+    "users": 3449,
+    "conversions": 145
+   }
+  ],
+  "guardrails": [
+   {
+    "name": "Revenue per visitor",
+    "control": 812.4,
+    "treatment": 806.1,
+    "higher_is_worse": false,
+    "tolerance": 0.01,
+    "note": "INR, 30-day window"
+   },
+   {
+    "name": "Support contacts per 1k users",
+    "control": 4.1,
+    "treatment": 4.14,
+    "higher_is_worse": true,
+    "tolerance": 0.02,
+    "note": "tickets raised after signup"
+   },
+   {
+    "name": "p95 page load (ms)",
+    "control": 640,
+    "treatment": 645,
+    "higher_is_worse": true,
+    "tolerance": 0.05,
+    "note": "no front-end change shipped"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mobile",
+    "control": {
+     "users": 61200,
+     "conversions": 2410
+    },
+    "treatment": {
+     "users": 61100,
+     "conversions": 2740
+    }
+   },
+   {
+    "name": "Desktop",
+    "control": {
+     "users": 40800,
+     "conversions": 1790
+    },
+    "treatment": {
+     "users": 40900,
+     "conversions": 1940
+    }
+   },
+   {
+    "name": "New visitors",
+    "control": {
+     "users": 71000,
+     "conversions": 2980
+    },
+    "treatment": {
+     "users": 71200,
+     "conversions": 3510
+    }
+   },
+   {
+    "name": "Returning",
+    "control": {
+     "users": 31000,
+     "conversions": 1220
+    },
+    "treatment": {
+     "users": 30800,
+     "conversions": 1170
+    }
+   }
+  ],
+  "mde_relative": 0.05
+ },
+ {
+  "id": "onboarding-tour",
+  "name": "Onboarding tour v2",
+  "hypothesis": "A shorter three-step tour increases week-1 activation.",
+  "metric": "activation",
+  "primary": "Week-1 activation rate",
+  "started": "2026-11-22",
+  "days": 30,
+  "control_daily": [
+   {
+    "users": 2426,
+    "conversions": 460
+   },
+   {
+    "users": 1993,
+    "conversions": 361
+   },
+   {
+    "users": 2014,
+    "conversions": 384
+   },
+   {
+    "users": 2071,
+    "conversions": 339
+   },
+   {
+    "users": 2286,
+    "conversions": 410
+   },
+   {
+    "users": 2041,
+    "conversions": 369
+   },
+   {
+    "users": 2068,
+    "conversions": 351
+   },
+   {
+    "users": 1781,
+    "conversions": 323
+   },
+   {
+    "users": 2097,
+    "conversions": 363
+   },
+   {
+    "users": 1894,
+    "conversions": 341
+   },
+   {
+    "users": 2189,
+    "conversions": 421
+   },
+   {
+    "users": 2317,
+    "conversions": 468
+   },
+   {
+    "users": 2158,
+    "conversions": 397
+   },
+   {
+    "users": 2237,
+    "conversions": 424
+   },
+   {
+    "users": 2247,
+    "conversions": 426
+   },
+   {
+    "users": 2024,
+    "conversions": 383
+   },
+   {
+    "users": 1876,
+    "conversions": 346
+   },
+   {
+    "users": 2181,
+    "conversions": 344
+   },
+   {
+    "users": 1836,
+    "conversions": 336
+   },
+   {
+    "users": 2061,
+    "conversions": 407
+   },
+   {
+    "users": 2075,
+    "conversions": 400
+   },
+   {
+    "users": 2152,
+    "conversions": 386
+   },
+   {
+    "users": 1990,
+    "conversions": 376
+   },
+   {
+    "users": 2099,
+    "conversions": 356
+   },
+   {
+    "users": 2229,
+    "conversions": 416
+   },
+   {
+    "users": 2091,
+    "conversions": 377
+   },
+   {
+    "users": 2058,
+    "conversions": 383
+   },
+   {
+    "users": 2119,
+    "conversions": 386
+   },
+   {
+    "users": 2022,
+    "conversions": 380
+   },
+   {
+    "users": 2131,
+    "conversions": 394
+   }
+  ],
+  "treatment_daily": [
+   {
+    "users": 2278,
+    "conversions": 448
+   },
+   {
+    "users": 2186,
+    "conversions": 446
+   },
+   {
+    "users": 1993,
+    "conversions": 376
+   },
+   {
+    "users": 2178,
+    "conversions": 407
+   },
+   {
+    "users": 1901,
+    "conversions": 352
+   },
+   {
+    "users": 1991,
+    "conversions": 382
+   },
+   {
+    "users": 2046,
+    "conversions": 419
+   },
+   {
+    "users": 2061,
+    "conversions": 404
+   },
+   {
+    "users": 2157,
+    "conversions": 406
+   },
+   {
+    "users": 2249,
+    "conversions": 436
+   },
+   {
+    "users": 2190,
+    "conversions": 396
+   },
+   {
+    "users": 2052,
+    "conversions": 395
+   },
+   {
+    "users": 2169,
+    "conversions": 401
+   },
+   {
+    "users": 1885,
+    "conversions": 358
+   },
+   {
+    "users": 2134,
+    "conversions": 410
+   },
+   {
+    "users": 2166,
+    "conversions": 438
+   },
+   {
+    "users": 2372,
+    "conversions": 395
+   },
+   {
+    "users": 2102,
+    "conversions": 388
+   },
+   {
+    "users": 2031,
+    "conversions": 394
+   },
+   {
+    "users": 2142,
+    "conversions": 378
+   },
+   {
+    "users": 1974,
+    "conversions": 349
+   },
+   {
+    "users": 2105,
+    "conversions": 396
+   },
+   {
+    "users": 1939,
+    "conversions": 361
+   },
+   {
+    "users": 1942,
+    "conversions": 366
+   },
+   {
+    "users": 2100,
+    "conversions": 391
+   },
+   {
+    "users": 1842,
+    "conversions": 362
+   },
+   {
+    "users": 1764,
+    "conversions": 351
+   },
+   {
+    "users": 2227,
+    "conversions": 409
+   },
+   {
+    "users": 2091,
+    "conversions": 426
+   },
+   {
+    "users": 2055,
+    "conversions": 360
+   }
+  ],
+  "guardrails": [
+   {
+    "name": "Support contacts per 1k users",
+    "control": 6.2,
+    "treatment": 6.88,
+    "higher_is_worse": true,
+    "tolerance": 0.02,
+    "note": "tickets raised in week 1"
+   },
+   {
+    "name": "Revenue per visitor",
+    "control": 740.0,
+    "treatment": 742.5,
+    "higher_is_worse": false,
+    "tolerance": 0.01,
+    "note": "INR, 30-day window"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Self-serve",
+    "control": {
+     "users": 42000,
+     "conversions": 7690
+    },
+    "treatment": {
+     "users": 42100,
+     "conversions": 7935
+    }
+   },
+   {
+    "name": "Sales-led",
+    "control": {
+     "users": 21000,
+     "conversions": 3845
+    },
+    "treatment": {
+     "users": 20900,
+     "conversions": 3945
+    }
+   }
+  ],
+  "mde_relative": 0.05
+ },
+ {
+  "id": "pricing-banner",
+  "name": "Pricing page banner",
+  "hypothesis": "A discount banner on the pricing page increases plan upgrades.",
+  "metric": "upgrade_rate",
+  "primary": "Plan upgrade rate",
+  "started": "2026-11-18",
+  "days": 30,
+  "control_daily": [
+   {
+    "users": 1535,
+    "conversions": 68
+   },
+   {
+    "users": 1554,
+    "conversions": 76
+   },
+   {
+    "users": 1386,
+    "conversions": 71
+   },
+   {
+    "users": 1879,
+    "conversions": 96
+   },
+   {
+    "users": 1591,
+    "conversions": 87
+   },
+   {
+    "users": 1404,
+    "conversions": 78
+   },
+   {
+    "users": 1514,
+    "conversions": 67
+   },
+   {
+    "users": 1457,
+    "conversions": 70
+   },
+   {
+    "users": 1637,
+    "conversions": 69
+   },
+   {
+    "users": 1576,
+    "conversions": 74
+   },
+   {
+    "users": 1828,
+    "conversions": 106
+   },
+   {
+    "users": 1531,
+    "conversions": 87
+   },
+   {
+    "users": 1726,
+    "conversions": 76
+   },
+   {
+    "users": 1507,
+    "conversions": 73
+   },
+   {
+    "users": 1582,
+    "conversions": 75
+   },
+   {
+    "users": 1560,
+    "conversions": 88
+   },
+   {
+    "users": 1449,
+    "conversions": 74
+   },
+   {
+    "users": 1517,
+    "conversions": 90
+   },
+   {
+    "users": 1594,
+    "conversions": 73
+   },
+   {
+    "users": 1913,
+    "conversions": 103
+   },
+   {
+    "users": 1748,
+    "conversions": 96
+   },
+   {
+    "users": 1524,
+    "conversions": 69
+   },
+   {
+    "users": 1548,
+    "conversions": 73
+   },
+   {
+    "users": 1625,
+    "conversions": 87
+   },
+   {
+    "users": 1625,
+    "conversions": 67
+   },
+   {
+    "users": 1568,
+    "conversions": 74
+   },
+   {
+    "users": 1511,
+    "conversions": 73
+   },
+   {
+    "users": 1741,
+    "conversions": 82
+   },
+   {
+    "users": 1581,
+    "conversions": 93
+   },
+   {
+    "users": 1576,
+    "conversions": 71
+   }
+  ],
+  "treatment_daily": [
+   {
+    "users": 1652,
+    "conversions": 72
+   },
+   {
+    "users": 1712,
+    "conversions": 90
+   },
+   {
+    "users": 1719,
+    "conversions": 92
+   },
+   {
+    "users": 1618,
+    "conversions": 66
+   },
+   {
+    "users": 1585,
+    "conversions": 82
+   },
+   {
+    "users": 1610,
+    "conversions": 72
+   },
+   {
+    "users": 1742,
+    "conversions": 82
+   },
+   {
+    "users": 1682,
+    "conversions": 58
+   },
+   {
+    "users": 1525,
+    "conversions": 80
+   },
+   {
+    "users": 1587,
+    "conversions": 75
+   },
+   {
+    "users": 1651,
+    "conversions": 87
+   },
+   {
+    "users": 1723,
+    "conversions": 87
+   },
+   {
+    "users": 1518,
+    "conversions": 68
+   },
+   {
+    "users": 1784,
+    "conversions": 83
+   },
+   {
+    "users": 1711,
+    "conversions": 88
+   },
+   {
+    "users": 1693,
+    "conversions": 70
+   },
+   {
+    "users": 1741,
+    "conversions": 84
+   },
+   {
+    "users": 1702,
+    "conversions": 88
+   },
+   {
+    "users": 1555,
+    "conversions": 87
+   },
+   {
+    "users": 1878,
+    "conversions": 97
+   },
+   {
+    "users": 1367,
+    "conversions": 69
+   },
+   {
+    "users": 1634,
+    "conversions": 85
+   },
+   {
+    "users": 1654,
+    "conversions": 82
+   },
+   {
+    "users": 1542,
+    "conversions": 100
+   },
+   {
+    "users": 1459,
+    "conversions": 76
+   },
+   {
+    "users": 1703,
+    "conversions": 80
+   },
+   {
+    "users": 1765,
+    "conversions": 106
+   },
+   {
+    "users": 1582,
+    "conversions": 71
+   },
+   {
+    "users": 1422,
+    "conversions": 66
+   },
+   {
+    "users": 1566,
+    "conversions": 75
+   }
+  ],
+  "guardrails": [
+   {
+    "name": "Revenue per visitor",
+    "control": 1180.0,
+    "treatment": 1176.0,
+    "higher_is_worse": false,
+    "tolerance": 0.01,
+    "note": "INR, 30-day window"
+   },
+   {
+    "name": "Discount take-up",
+    "control": 0.0,
+    "treatment": 0.31,
+    "higher_is_worse": true,
+    "tolerance": 0.5,
+    "note": "share of upgrades using a code"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Starter plan",
+    "control": {
+     "users": 26000,
+     "conversions": 1210
+    },
+    "treatment": {
+     "users": 25900,
+     "conversions": 1240
+    }
+   },
+   {
+    "name": "Growth plan",
+    "control": {
+     "users": 22000,
+     "conversions": 1240
+    },
+    "treatment": {
+     "users": 22100,
+     "conversions": 1255
+    }
+   }
+  ],
+  "mde_relative": 0.05
+ }
+]
